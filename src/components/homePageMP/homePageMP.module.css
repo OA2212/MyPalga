@@ -1,0 +1,9 @@
+.btns{
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+    margin: 5px;
+}
+.btns>Button{
+    margin: 5px;
+}

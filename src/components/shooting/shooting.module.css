@@ -1,0 +1,22 @@
+.btnAdd{
+    justify-content: center;
+    display: flex;
+    padding: 10px;
+    margin: 10px;
+}
+
+.shootingDetails{
+    background-color: rgb(220, 215, 215);
+    border-radius: 15px;
+    text-align: right;
+    direction: rtl;
+    margin: 15px;
+    padding: 10px;
+}
+
+.selectOption{
+    width: 300px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}

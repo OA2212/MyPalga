@@ -1,0 +1,22 @@
+.label{
+    direction: rtl;
+    text-align: right;
+    margin-right: 10px;
+    padding: 5px;
+}
+
+.tashDiv{
+    background-color: rgb(220, 215, 215);
+    border-radius: 15px;
+    text-align: right;
+    direction: rtl;
+    margin: 15px;
+    padding: 10px;
+}
+
+.btnAdd{
+    justify-content: center;
+    display: flex;
+    padding: 10px;
+    margin: 10px;
+}

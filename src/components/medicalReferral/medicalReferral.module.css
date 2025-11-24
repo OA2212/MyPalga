@@ -1,0 +1,16 @@
+.referralsDiv {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%; 
+  }
+  
+  .referralsDiv > Table {
+    width: 70%;
+    margin-bottom: 20px;
+  }
+  
+  .referralsDiv > ModalAddNewReferral {
+    width: 70%;
+  }

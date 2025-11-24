@@ -1,0 +1,17 @@
+.tzelemsDetails {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%; 
+  }
+  
+  .tzelemsDetails > Table {
+    width: 70%;
+    margin-bottom: 20px;
+  }
+  
+  .tzelemsDetails > ModalAddNewItem {
+    width: 70%;
+  }
+  

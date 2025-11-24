@@ -1,0 +1,23 @@
+.btnAdd{
+    justify-content: center;
+    display: flex;
+    padding: 10px;
+    margin: 10px;
+}
+
+.listDiv{
+    background-color: rgb(220, 215, 215);
+    border-radius: 15px;
+    text-align: right;
+    margin: 15px;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.selectOption{
+    width: 300px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
